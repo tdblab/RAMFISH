@@ -9,10 +9,12 @@ The suite processes high-resolution microscopy channels through a user-friendly 
 
 By standardizing coordinate space across iterative hybridization rounds, RAMFISH enables researchers to reconstruct publication-grade, high-dimensional composite spatial-expression maps across intact tissue architectures.
 
-A newer fully integrated app with all five tools called RAMFISH_Studio can be found at: [https://anonymous.4open.science/r/RAMFISH_Studio-C6CD/README.md].
+A newer fully integrated app with all five tools called RAMFISH_Studio can be found at: https://github.com/tdblab/RAMFISH_Studio.
 
 An online test version can be accessed at: https://ramfishstudio.streamlit.app/
 Note that the Streamlit app is just for quick tests of small files and is constrained by online resources.
+
+Raw large datasets are available at Zenodo: https://doi.org/10.5281/zenodo.22237510
 
 ---
 <img width="512" height="403" alt="ramfish-logo" src="https://github.com/user-attachments/assets/d0b51d1c-b640-4795-a3f5-75f36986831b" />
