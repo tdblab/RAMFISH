@@ -17,7 +17,6 @@ Note that the Streamlit app is just for quick tests of small files and is constr
 Raw large datasets are available at Zenodo: https://doi.org/10.5281/zenodo.22237510
 
 ---
-<img width="512" height="403" alt="ramfish-logo" src="https://github.com/user-attachments/assets/d0b51d1c-b640-4795-a3f5-75f36986831b" />
 
 ## 🌱 Beginner-Friendly Installation Guide
 
